@@ -1,0 +1,92 @@
+/* Glassy International — Responsive (Unimart-style storefront) */
+@media (max-width:1280px){
+  .grid-cats,.grid-products{grid-template-columns:repeat(3,1fr)}
+  .benefits-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:24px}
+  .hero-banner{min-height:420px}
+  .founder-grid{grid-template-columns:360px 1fr;gap:40px}
+  .split{gap:40px}.highlights{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .header-note{display:none}
+  .promo-grid{grid-template-columns:1fr}
+  .search-box{max-width:380px}
+}
+@media (max-width:768px){
+  :root{--pad:18px;--space-xl:64px}
+  body{padding-bottom:64px}
+  /* Off-canvas nav (fixed, slides in from the right) */
+  .nav-toggle{display:block}
+  .header-nav{border-bottom:0}
+  .nav-inner{min-height:0}
+  .main-nav{position:fixed;top:0;right:0;bottom:0;width:min(320px,85vw);background:#fff;z-index:110;box-shadow:-8px 0 30px rgba(17,24,39,.18);transform:translateX(105%);transition:transform .3s ease;padding:24px}
+  .main-nav.open{transform:translateX(0)}
+  .main-nav ul{flex-direction:column;gap:0}
+  .main-nav li{border-bottom:1px solid var(--line-2)}
+  .main-nav a{display:block;padding:14px 0;border-bottom:0}
+  .header-cta{display:none}
+  .search-lg{display:none}
+  .site-header.search-open .search-lg{display:flex;position:absolute;top:100%;left:0;right:0;max-width:none;border-radius:0;border-left:0;border-right:0;z-index:105}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-banner{min-height:380px}
+  .hero-banner-content{padding:28px}
+  .founder-grid,.split,.product-layout,.contact-layout{grid-template-columns:1fr;gap:32px}
+  .grid-cats,.grid-products{grid-template-columns:repeat(2,1fr)}
+  .highlights{grid-template-columns:1fr}
+  .benefits-grid{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .modal-close{top:8px;right:8px}
+  /* Mobile bottom nav — 5 items */
+  .mobile-bottom-nav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:130;background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(17,24,39,.08)}
+  .mobile-bottom-nav a,.mobile-bottom-nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 4px 10px;font:inherit;font-size:.72rem;font-weight:700;color:var(--ink);background:none;border:0;cursor:pointer;text-decoration:none}
+  .mobile-bottom-nav a:hover,.mobile-bottom-nav button:hover{color:var(--brass-dark)}
+  .mbn-icon{font-size:1.25rem;line-height:1}
+  .back-to-top{bottom:76px}
+}
+@media (max-width:390px){
+  .grid-cats,.grid-products{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+  .hero-banner{min-height:340px}
+  .filter-bar select{min-width:100%}
+  body{font-size:15.5px}
+}
+@media (max-width:360px){
+  .logo{font-size:1.2rem}
+  .thumbs img{width:64px;height:64px}
+}
+@media (max-width:1024px){
+  .grid-videos,.testi-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .grid-videos,.testi-grid{grid-template-columns:1fr}
+}
+@media (max-width:1024px){
+  .clients-grid{grid-template-columns:repeat(2,1fr)}
+  .services-grid{grid-template-columns:1fr}
+  .process-strip{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .values-grid{grid-template-columns:repeat(2,1fr)}
+  .strength-grid{grid-template-columns:1fr}
+  .factory-grid{grid-template-columns:repeat(2,1fr)}
+  .md-tile{max-width:360px}
+}
+@media (max-width:768px){
+  .logo-img{height:44px}
+  .footer-logo-img{height:56px}
+  .page-hero{min-height:280px}
+  .page-hero-content{padding:28px}
+  .clients-grid{grid-template-columns:repeat(2,1fr)}
+  .process-strip{grid-template-columns:1fr}
+  .values-grid{grid-template-columns:1fr}
+  .factory-grid{grid-template-columns:1fr}
+}
+@media (max-width:390px){
+  .clients-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr}
+  .logo-img{height:38px}
+}
+@media (max-width:390px){
+  .page-btn{min-width:40px;min-height:40px;padding:8px 10px;font-size:.88rem}
+}

@@ -1,0 +1,23 @@
+/* Glassy International — Animations (CSS only, IntersectionObserver reveal) */
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.hero .hero-banner{animation:fadeUp .8s ease both}
+.hero .hero-side{animation:fadeUp .8s .15s ease both}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+.tab{transition:background .2s,color .2s,border-color .2s}
+.promo-card img,.side-promo img{transition:transform .5s ease}
+/* Video modal */
+.modal{position:fixed;inset:0;z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex;animation:fadeIn .25s ease}
+.modal-backdrop{position:absolute;inset:0;background:rgba(17,24,39,.82)}
+.modal-box{position:relative;background:#111827;color:#fff;max-width:880px;width:100%;padding:0;border-radius:12px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.modal-box video{width:100%;display:block;aspect-ratio:16/9;background:#000}
+.modal-close{position:absolute;top:-14px;right:-14px;width:40px;height:40px;border-radius:50%;background:var(--brass);color:#fff;border:0;font-size:1.2rem;cursor:pointer;z-index:2}
+.modal-note{padding:16px 20px;font-size:.92rem;color:#d6d0c2}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+  .topbar-track{animation:none}
+  .reveal{opacity:1;transform:none}
+}
