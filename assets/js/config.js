@@ -20,7 +20,7 @@ window.GI_CONFIG = {
   },
   video: {
     src: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Pattu_weaving_in_Kullu_district%2C_Himachal_Pradesh.webm",
-    poster: "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=1600&auto=format&fit=crop",
+    poster: "assets/images/photo-1558769132-cb1aea458c5e.jpg",
     title: "Glassy International Ltd — Textiles in focus",
     note: "Inside the collection — weaving, dyeing and garment making.",
     recommended: [
@@ -28,7 +28,7 @@ window.GI_CONFIG = {
         title: "Weaving & Fabric Making",
         topic: "Weaving & Fabric Making",
         description: "How woven fabrics are made — from yarn to finished cloth.",
-        poster: "https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?q=80&w=1200&auto=format&fit=crop",
+        poster: "assets/images/photo-1528459801416-a9e53bbf4e17.jpg",
         src: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Pattu_weaving_in_Kullu_district%2C_Himachal_Pradesh.webm",
         source: "Wikimedia Commons — File:Pattu weaving in Kullu district, Himachal Pradesh.webm"
       },
@@ -36,7 +36,7 @@ window.GI_CONFIG = {
         title: "Dyeing & Finishing",
         topic: "Dyeing & Finishing",
         description: "Colour, dyeing and finishing — how fabric gets its look and feel.",
-        poster: "https://images.unsplash.com/photo-1564859228273-274232fdb516?q=80&w=1200&auto=format&fit=crop",
+        poster: "assets/images/photo-1564859228273-274232fdb516.jpg",
         src: "https://upload.wikimedia.org/wikipedia/commons/1/17/Chinchero.-_Wool_dyed_with_natural_dyes_%28video%29.webm",
         source: "Wikimedia Commons — File:Chinchero.- Wool dyed with natural dyes (video).webm"
       },
@@ -44,7 +44,7 @@ window.GI_CONFIG = {
         title: "Garment Making & Stitching",
         topic: "Garment Making & Stitching",
         description: "Cutting, stitching and finishing — turning fabric into garments.",
-        poster: "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=1200&auto=format&fit=crop",
+        poster: "assets/images/photo-1556905055-8f358a7a47b2.jpg",
         src: "https://upload.wikimedia.org/wikipedia/commons/9/98/Sewing_with_a_1894_Singer_sewing_machine.webm",
         source: "Wikimedia Commons — File:Sewing with a 1894 Singer sewing machine.webm"
       }

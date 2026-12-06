@@ -46,11 +46,19 @@
   if(mail){ mail.href="mailto:"+window.GI_CONFIG.contact.email+"?subject="+encodeURIComponent("Enquiry: "+p.name)+"&body="+encodeURIComponent("Hello Glassy International,\n\nI would like more information about: "+p.name+" ("+p.slug+")\n\nMy requirements:\n"); }
   var wa=document.getElementById("p-whatsapp");
   if(wa){ if(window.GI_CONFIG.contact.whatsapp){ wa.href="https://wa.me/"+window.GI_CONFIG.contact.whatsapp+"?text="+encodeURIComponent("Hello Glassy International, I would like more information about "+p.name+"."); wa.style.display=""; } else wa.style.display="none"; }
-  // Related products
+  // Related products: the product's listed related items first, then every
+  // other product in the same category. Never cap at 3 — show all of them
+  // when there are 12 or fewer, paginate (12 per page) only above 12.
   var relEl=document.getElementById("p-related");
   if(relEl){
-    var rel=(p.related||[]).map(window.GI.prodBySlug).filter(Boolean);
-    if(!rel.length && cat) rel=(window.GI_PRODUCTS||[]).filter(function(x){return x.category===p.category && x.slug!==p.slug;}).slice(0,4);
+    var seen={}; seen[p.slug]=true;
+    var rel=[];
+    (p.related||[]).map(window.GI.prodBySlug).filter(Boolean).forEach(function(x){
+      if(!seen[x.slug]){ seen[x.slug]=true; rel.push(x); }
+    });
+    (window.GI_PRODUCTS||[]).filter(function(x){return x.category===p.category && !seen[x.slug];}).forEach(function(x){
+      seen[x.slug]=true; rel.push(x);
+    });
     if(!rel.length){ relEl.innerHTML='<p class="form-note">No related products listed yet.</p>'; }
     else if(rel.length>12){ window.GI.paginate({grid:relEl, list:rel, pageSize:12, showCount:false}); }
     else { relEl.innerHTML=rel.map(window.GI.prodCard).join(""); }
